@@ -14,7 +14,7 @@ layout: compress
     {% include browser-upgrade.html %}
     {% include masthead.html %}
 
-    <main id="main" role="main" aria-label="Main content">
+    <main id="main"{% unless page.author_profile or layout.author_profile or page.sidebar %} class="main--no-sidebar"{% endunless %} role="main" aria-label="Main content">
       {% include sidebar.html %}
     
       <article class="page" itemscope itemtype="http://schema.org/Person">

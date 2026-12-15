@@ -1,0 +1,409 @@
+[
+  {
+    "title": "Learning from Failures: Retrieval-Centric CoT via Hard Negatives for Unified Multimodal Retrieval",
+    "year": 2027,
+    "venue": "AAAI",
+    "authors": "Zelong Sun\\*, Jun Wang\\*, **Kaicheng Yang\\†**, Tiancheng Gu, Ziyong Feng, Zhiwu Lu",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2608.06060"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/deepglint/UniME-R1"
+      },
+      {
+        "label": "公众号",
+        "url": "https://mp.weixin.qq.com/s/Bf8UtnXwVqaQFUOBjNq3tQ"
+      }
+    ],
+    "contribution": "Project Leader",
+    "short_title": "UniME-R1",
+    "featured_order": 1,
+    "image": "/_pages/includes/image_paper/UniME-R1.png"
+  },
+  {
+    "title": "ProCLIP: Progressive Vision-Language Alignment via LLM-based Embedder",
+    "year": 2026,
+    "venue": "NeurIPS",
+    "authors": "Xiaoxing Hu\\*, **Kaicheng Yang\\†**, Ziqi Ye, Ziyang Gong, Qi Ming, Zonghao Guo, Yu Tian, Xiang An, Ziyong Feng, Xue Yang",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2510.18795"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/VisionXLab/ProCLIP"
+      }
+    ],
+    "contribution": "Project Leader",
+    "short_title": "ProCLIP",
+    "featured_order": 2,
+    "image": "/_pages/includes/image_paper/ProCLIP.png"
+  },
+  {
+    "title": "UniME-V2: MLLM-as-a-Judge for Universal Multimodal Embedding Learning",
+    "year": 2026,
+    "venue": "AAAI",
+    "authors": "Tiancheng Gu\\*, **Kaicheng Yang\\***, Kaichen Zhang, Xiang An, Ziyong Feng, Yueyi Zhang, Weidong Cai, Jiankang Deng, Lidong Bing",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2510.13515"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/GaryGuTC/UniME-v2"
+      },
+      {
+        "label": "Project",
+        "url": "https://garygutc.github.io/UniME-v2/"
+      },
+      {
+        "label": "公众号",
+        "url": "https://mp.weixin.qq.com/s/LnSqRpnxH33lzmCAFeGfHA"
+      }
+    ],
+    "contribution": "Oral, Equal First Author",
+    "short_title": "UniME-V2",
+    "featured_order": 3,
+    "image": "/_pages/includes/image_paper/UniMEV2.jpg"
+  },
+  {
+    "title": "ViCToR: Improving Visual Comprehension via Token Reconstruction for Pretraining LMMs",
+    "year": 2026,
+    "venue": "AAAI",
+    "authors": "Yin Xie\\*, **Kaicheng Yang\\***, Peirou Liang\\*, Xiang An, Yongle Zhao, Yumeng Wang, Ziyong Feng, Roy Miles, Ismail Elezi, Jiankang Deng",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2410.14332"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/deepglint/Victor"
+      }
+    ],
+    "contribution": "Equal First Author",
+    "short_title": "ViCToR",
+    "image": "/_pages/includes/image_paper/ViCToR.jpg"
+  },
+  {
+    "title": "Gradient-Attention Guided Dual-Masking Synergetic Framework for Robust Text-based Person Retrieval",
+    "year": 2025,
+    "venue": "EMNLP",
+    "authors": "Tianlu Zheng\\*, Yifan Zhang\\*, Xiang An, Ziyong Feng, **Kaicheng Yang†**, Qichuan Ding",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://aclanthology.org/2025.emnlp-main.14.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Multimodal-Representation-Learning-MRL/GA-DMS"
+      }
+    ],
+    "contribution": "Corresponding Author",
+    "short_title": "GA-DMS",
+    "image": "/_pages/includes/image_paper/GA-DMS.jpg"
+  },
+  {
+    "title": "Decoupled Global-Local Alignment for Improving Compositional Understanding",
+    "year": 2025,
+    "venue": "ACM MM",
+    "authors": "Xiaoxing Hu\\*, **Kaicheng Yang\\***, Jun Wang, Haoran Xu, Ziyong Feng, Yupei Wang",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2504.16801"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/xiaoxing2001/DeGLA"
+      },
+      {
+        "label": "Project",
+        "url": "https://xiaoxing2001.github.io/DeGLA.github.io/"
+      },
+      {
+        "label": "公众号",
+        "url": "https://mp.weixin.qq.com/s/VC3K96_tKrVbdBux0zsD2Q"
+      }
+    ],
+    "contribution": "Equal First Author",
+    "short_title": "DeGLA",
+    "image": "/_pages/includes/image_paper/DeGLA.jpg"
+  },
+  {
+    "title": "Breaking the Modality Barrier: Universal Embedding Learning with Multimodal LLMs",
+    "year": 2025,
+    "venue": "ACM MM",
+    "authors": "Tiancheng Gu\\*, **Kaicheng Yang\\***, Ziyong Feng, Xingjun Wang, Yanzhao Zhang, Dingkun Long, Yingda Chen, Weidong Cai, Jiankang Deng",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2504.17432"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/deepglint/UniME"
+      },
+      {
+        "label": "Project",
+        "url": "https://garygutc.github.io/UniME/"
+      },
+      {
+        "label": "公众号",
+        "url": "https://mp.weixin.qq.com/s/d4huTt19EWBkvtzAHDI1uQ"
+      }
+    ],
+    "contribution": "Equal First Author",
+    "short_title": "UniME",
+    "featured_order": 4,
+    "image": "/_pages/includes/image_paper/UniME.jpg"
+  },
+  {
+    "title": "RealSyn: An Effective and Scalable Multimodal Interleaved Document Transformation Paradigm",
+    "year": 2025,
+    "venue": "ACM MM",
+    "authors": "Tiancheng Gu\\*, **Kaicheng Yang\\***, Chaoyi Zhang, Yin Xie, Xiang An, Ziyong Feng, Dongnan Liu, Weidong Cai, Jiankang Deng",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2502.12513"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/deepglint/RealSyn"
+      },
+      {
+        "label": "Project",
+        "url": "https://garygutc.github.io/RealSyn/"
+      },
+      {
+        "label": "公众号",
+        "url": "https://mp.weixin.qq.com/s/CnuVZMSkYHpFwnfaLZ-3qA"
+      }
+    ],
+    "contribution": "Equal First Author",
+    "short_title": "RealSyn",
+    "featured_order": 7,
+    "image": "/_pages/includes/image_paper/RealSyn.jpg"
+  },
+  {
+    "title": "DanQing: An Up-to-Date Large-Scale Chinese VisionLanguage Pre-training Dataset",
+    "year": 2026,
+    "venue": "Technical Report ",
+    "authors": "Hengyu Shen\\*, Tiancheng Gu\\*, Bin Qin, Lan Wu, Yuling Wu, Shuo Tan, Zelong Sun, Jun Wang, Nan Wu, Xiang An, Weidong Cai, Ziyong Feng, **Kaicheng Yang\\†**",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2601.10305"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/deepglint/DanQing"
+      },
+      {
+        "label": "Project",
+        "url": "https://deepglint.github.io/DanQing/"
+      },
+      {
+        "label": "公众号",
+        "url": "https://mp.weixin.qq.com/s/sESjYKf50c54SruQAn4LEg"
+      }
+    ],
+    "contribution": "Project Leader",
+    "short_title": "DanQing",
+    "featured_order": 5,
+    "image": "/_pages/includes/image_paper/DanQing.png"
+  },
+  {
+    "title": "Region-based Cluster Discrimination for Visual Representation Learning",
+    "year": 2025,
+    "venue": "ICCV",
+    "authors": "Yin Xie\\*, **Kaicheng Yang\\***, Xiang An\\*, Kun Wu, Yongle Zhao, Weimo Deng, Zimin Ran, Yumeng Wang, Ziyong Feng, Roy Miles, Ismail Elezi, Jiankang Deng",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Xie_Region-based_Cluster_Discrimination_for_Visual_Representation_Learning_ICCV_2025_paper.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/deepglint/MVT"
+      },
+      {
+        "label": "公众号",
+        "url": "https://mp.weixin.qq.com/s/zblF44G7aVet-jyNM5sGVw"
+      }
+    ],
+    "contribution": "Highlight, Equal First Author",
+    "short_title": "RICE",
+    "featured_order": 6,
+    "image": "/_pages/includes/image_paper/RICE.jpg"
+  },
+  {
+    "title": "CLIP-CID: Efficient CLIP Distillation via Cluster-Instance Discrimination",
+    "year": 2025,
+    "venue": "AAAI",
+    "authors": "**Kaicheng Yang\\***, Tiancheng Gu\\*, Xiang An, Haiqiang Jiang, Xiangzi Dai, Ziyong Feng, Weidong Cai, Jiankang Deng",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2408.09441"
+      },
+      {
+        "label": "公众号",
+        "url": "https://mp.weixin.qq.com/s/vb1-nm-PXSJD5Qt-qIifyg"
+      }
+    ],
+    "contribution": "First Author",
+    "short_title": "CLIP-CID",
+    "featured_order": 8,
+    "image": "/_pages/includes/image_paper/CLIP-CID.jpg"
+  },
+  {
+    "title": "ORID: Organ-Regional Information Driven Framework for Radiology Report Generation",
+    "year": 2025,
+    "venue": "WACV",
+    "authors": "Tiancheng Gu\\*, **Kaicheng Yang\\***, Xiang An, Ziyong Feng, Dongnan Liu, Weidong Cai",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2411.13025"
+      }
+    ],
+    "contribution": "Oral, Equal First Author",
+    "short_title": "ORID",
+    "image": "/_pages/includes/image_paper/ORID.jpg"
+  },
+  {
+    "title": "RWKV-CLIP: A Robust Vision-Language Representation Learner",
+    "year": 2024,
+    "venue": "EMNLP",
+    "authors": "Tiancheng Gu\\*, **Kaicheng Yang\\***, Xiang An, Ziyong Feng, Dongnan Liu, Weidong Cai, Jiankang Deng",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2406.06973"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/deepglint/RWKV-CLIP"
+      },
+      {
+        "label": "公众号",
+        "url": "https://mp.weixin.qq.com/s/0sDHeN3QwF6AdFx3QyOvRw"
+      }
+    ],
+    "contribution": "Equal First Author",
+    "short_title": "RWKV-CLIP",
+    "image": "/_pages/includes/image_paper/RWKV-CLIP.jpg"
+  },
+  {
+    "title": "Multi-label Cluster Discrimination for Visual Representation Learning",
+    "year": 2024,
+    "venue": "ECCV",
+    "authors": "Xiang An, **Kaicheng Yang**, Xiangzi Dai, Ziyong Feng, Jiankang Deng",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2407.17331"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/deepglint/unicom"
+      },
+      {
+        "label": "公众号",
+        "url": "https://mp.weixin.qq.com/s/K2GbXh6GlV06-6Q4DYbPFg"
+      }
+    ],
+    "short_title": "MLCD",
+    "image": "/_pages/includes/image_paper/MLCD.jpg"
+  },
+  {
+    "title": "ALIP: Adaptive Language-Image Pre-training with Synthetic Caption",
+    "year": 2023,
+    "venue": "ICCV",
+    "authors": "**Kaicheng Yang**, Jiankang Deng, Xiang An, Jiawei Li, Ziyong Feng, Jia Guo, Jing Yang, Tongliang Liu",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2308.08428"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/deepglint/ALIP"
+      },
+      {
+        "label": "公众号",
+        "url": "https://mp.weixin.qq.com/s/lq_coUgV5A_h9RGvYhKaEA"
+      }
+    ],
+    "contribution": "First Author",
+    "short_title": "ALIP",
+    "image": "/_pages/includes/image_paper/ALIP.jpg"
+  },
+  {
+    "title": "Unicom: Universal and Compact Representation Learning for Image Retrieval",
+    "year": 2023,
+    "venue": "ICLR",
+    "authors": "Xiang An, Jiankang Deng, **Kaicheng Yang**, Jiawei Li, Ziyong Feng, Jia Guo, Jing Yang, Tongliang Liu",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2304.05884"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/deepglint/unicom"
+      },
+      {
+        "label": "公众号",
+        "url": "https://mp.weixin.qq.com/s/GmrbHexhaJ-3q4-2SW5Wig"
+      }
+    ],
+    "short_title": "Unicom",
+    "image": "/_pages/includes/image_paper/unicom.jpg"
+  },
+  {
+    "title": "CM-BERT: Cross-Modal BERT for Text-Audio Sentiment Analysis",
+    "year": 2020,
+    "venue": "ACM MM",
+    "authors": "**Kaicheng Yang**, Hua Xu, Kai Gao",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://dl.acm.org/doi/10.1145/3394171.3413690"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/thuiar/Cross-Modal-BERT"
+      }
+    ],
+    "contribution": "Oral, First Author",
+    "short_title": "CM-BERT",
+    "image": "/_pages/includes/image_paper/CM-BERT.jpg"
+  },
+  {
+    "title": "CH-SIMS: A Chinese Multimodal Sentiment Analysis Dataset with Fine-grained Annotations of Modality",
+    "year": 2020,
+    "venue": "ACL",
+    "authors": "Wenmeng Yu, Hua Xu, Fanyang Meng, Yilin Zhu, Yixiao Ma, Jiele Wu, Jiyun Zou, **Kaicheng Yang**",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://aclanthology.org/2020.acl-main.343.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/thuiar/MMSA"
+      }
+    ],
+    "short_title": "CH-SIMS",
+    "image": "/_pages/includes/image_paper/CH-SIMS.jpg"
+  }
+]

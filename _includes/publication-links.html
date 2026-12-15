@@ -1,0 +1,5 @@
+<ul class="paper-links" aria-label="Publication links">
+  {% for resource in paper.links %}
+    <li><a href="{{ resource.url | escape }}">{{ resource.label }} <span aria-hidden="true">↗</span></a></li>
+  {% endfor %}
+</ul>

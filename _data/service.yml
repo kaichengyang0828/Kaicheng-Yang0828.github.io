@@ -1,6 +1,18 @@
 # Professional service and reviewing
 
 conferences:
+  - name: "ACL"
+    full_name: "Annual Meeting of the Association for Computational Linguistics"
+    role: "Area Chair"
+    
+  - name: "EMNLP"
+    full_name: "Conference on Empirical Methods in Natural Language Processing"
+    role: "Area Chair"
+    
+  - name: "NAACL"
+    full_name: "North American Chapter of the Association for Computational Linguistics"
+    role: "Area Chair"
+
   - name: "NeurIPS"
     full_name: "Conference on Neural Information Processing Systems"
     role: "Reviewer"
@@ -32,18 +44,11 @@ conferences:
   - name: "AAAI"
     full_name: "AAAI Conference on Artificial Intelligence"
     role: "Reviewer"
-    
-  - name: "ACL"
-    full_name: "Annual Meeting of the Association for Computational Linguistics"
+
+  - name: "WWW"
+    full_name: "ACM Web Conference"
     role: "Reviewer"
-    
-  - name: "EMNLP"
-    full_name: "Conference on Empirical Methods in Natural Language Processing"
-    role: "Reviewer"
-    
-  - name: "NAACL"
-    full_name: "North American Chapter of the Association for Computational Linguistics"
-    role: "Reviewer"
+  
 
 journals:
   - name: "TMM"

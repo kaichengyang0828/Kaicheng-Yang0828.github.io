@@ -23,11 +23,9 @@ baidu_site_verification  :
 # Site Author
 author:
   name             : "Kaicheng Yang"
-  avatar           : "images/ykc.jpeg"
-  bio              : "XingChen AGI Lab"
   job_title        : "Algorithm Researcher"
   location         : "Beijing"
-  employer         :
+  employer         : "XingChen AGI Lab"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?view_op=list_works&hl=zh-CN&hl=zh-CN&user=AQMkoXIAAAAJ"
   email            : "kaichengyang0828@gmail.com"
