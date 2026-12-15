@@ -1,0 +1,71 @@
+_pages/includes/news.md
+  s_e003f5b21ead8d::t_5d335a2b6ccf2e 2-8,10-18
+  s_e003f5b21ead8d::t_2523dc9bcc28b0 1
+  s_e003f5b21ead8d::t_b521d60b7e75ab 19-21
+_layouts/research-home.html
+  s_e003f5b21ead8d::t_5d335a2b6ccf2e 1-51
+  s_e003f5b21ead8d::t_d284733c091f86 52-54
+_includes/seo.html
+  s_e003f5b21ead8d::t_8a5b33088ccb30 4-5
+  s_e003f5b21ead8d::t_8ff7d08af1a8b1 49,92,94,100
+_pages/includes/education.md
+  s_e003f5b21ead8d::t_5d335a2b6ccf2e 1-11
+  s_e003f5b21ead8d::t_15b32d3282e239 12-14
+_pages/includes/service.md
+  s_e003f5b21ead8d::t_5d335a2b6ccf2e 1-7,10-15
+_pages/includes/intro.md
+  s_e003f5b21ead8d::t_5d335a2b6ccf2e 1-10,12-30
+  s_e003f5b21ead8d::t_bd17c573db8186 31-33
+_config.yml
+  s_e003f5b21ead8d::t_8ff7d08af1a8b1 28
+assets/css/research-home.css
+  s_e003f5b21ead8d::t_5d335a2b6ccf2e 1-379,382
+  s_e003f5b21ead8d::t_c395498a942bc3 380-381
+  s_e003f5b21ead8d::t_0d7fa7b45451b0 383-385
+_data/publications.json
+  s_e003f5b21ead8d::t_5d335a2b6ccf2e 1-294,296,299-301,303-305,307-308
+  s_e003f5b21ead8d::t_995d13c44ce1db 295
+  s_e003f5b21ead8d::t_88aa85dca60176 297-298
+  s_e003f5b21ead8d::t_47c6a824eca60b 302
+  s_e003f5b21ead8d::t_bdbf720215c02a 306
+  s_e003f5b21ead8d::t_192705b58d9b17 309-311
+_includes/author-profile.html
+  s_e003f5b21ead8d::t_8ff7d08af1a8b1 8-12,19-21
+_pages/includes/experience.md
+  s_e003f5b21ead8d::t_5d335a2b6ccf2e 1-14
+_includes/publication-links.html
+  s_e003f5b21ead8d::t_5d335a2b6ccf2e 1-5
+_layouts/default.html
+  s_e003f5b21ead8d::t_8ff7d08af1a8b1 17
+_pages/about.md
+  s_e003f5b21ead8d::t_5d335a2b6ccf2e 2,7,12,14-25,27-44,46-51,54
+  s_e003f5b21ead8d::t_8ff7d08af1a8b1 6
+  s_e003f5b21ead8d::t_bb22123c0ba4bb 52
+  s_e003f5b21ead8d::t_9b32e4008aa767 55-57
+_pages/includes/pub.md
+  s_e003f5b21ead8d::t_5d335a2b6ccf2e 1-22,39,41
+  s_e003f5b21ead8d::t_3ba47c7ba6d73c 23-25,36-38
+  s_e003f5b21ead8d::t_6b7ee560132f19 40
+  s_e003f5b21ead8d::t_4d8f6e7de0a035 42-44
+_sass/_custom.scss
+  s_e003f5b21ead8d::t_8ff7d08af1a8b1 704-707
+assets/js/research-home.js
+  s_e003f5b21ead8d::t_5d335a2b6ccf2e 1-185
+  s_e003f5b21ead8d::t_af151abcdb9993 186-188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "951d093ee1841bcc923dcce2ec619dfbb91df015",
+  "prompts": {},
+  "sessions": {
+    "s_e003f5b21ead8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20390-8480-7200-84aa-16727d293793",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yangkc1 <yangkc1@chinatelecom.cn>"
+    }
+  }
+}
